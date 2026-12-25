@@ -24,6 +24,11 @@ I build things, mostly in Go and Rust.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1e21?style=flat&logo=postgresql)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-1e1e21?style=flat&logo=cloudflare)
 
+![tests](https://img.shields.io/badge/tests-probably_fine-1e1e21?style=flat)
+![bugs](https://img.shields.io/badge/bugs-features-1e1e21?style=flat)
+![sleep](https://img.shields.io/badge/sleep-404-1e1e21?style=flat)
+![works on](https://img.shields.io/badge/works_on-my_Xeon-1e1e21?style=flat)
+
 [![Discord](https://lanyard.cnrad.dev/api/465618379642896394?bg=1e1e21&borderRadius=16px)](https://discord.com/users/465618379642896394)
 
 [mrkiko.eu](https://mrkiko.eu) · [Telegram](https://t.me/mrkiko1)
