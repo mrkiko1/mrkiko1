@@ -8,6 +8,6 @@ Hi! mrkiko here
 
 **Mostly talking here:**
 [![Telegram](https://img.shields.io/badge/Telegram-chat-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/kimchios)
-[![Discord](https://img.shields.io/badge/Discord-kimchios-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/kimchios)
+[![Discord](https://img.shields.io/badge/Discord-kimchios-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/mr_kiko)
 
 More about me and my projects [here](https://mrkiko.eu/)
