@@ -29,6 +29,8 @@ I build things, mostly in Go and Rust.
 ![sleep](https://img.shields.io/badge/sleep-404-1e1e21?style=flat)
 ![works on](https://img.shields.io/badge/works_on-my_Xeon-1e1e21?style=flat)
 
+
+![moo](https://readme-typing-svg.demolab.com?lines=moo;moooo;still+allegedly+a+developer&color=ABABB3)
 [![Discord](https://lanyard.cnrad.dev/api/465618379642896394?bg=1e1e21&borderRadius=16px)](https://discord.com/users/465618379642896394)
 
 [mrkiko.eu](https://mrkiko.eu) · [Telegram](https://t.me/mrkiko1)
