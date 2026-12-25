@@ -1,4 +1,4 @@
-Hi! Kimchios here, repo's mostly private, unless it's open source or source available!
+Hi! mrkiko here
 
 **What i work on:**
 [![MacBook](https://img.shields.io/badge/MacBook_Pro-M3_Pro_12C%2F18G-18181B?style=flat-square&logo=apple&logoColor=white)](https://github.com/kimchios)
@@ -9,3 +9,5 @@ Hi! Kimchios here, repo's mostly private, unless it's open source or source avai
 **Mostly talking here:**
 [![Telegram](https://img.shields.io/badge/Telegram-chat-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/kimchios)
 [![Discord](https://img.shields.io/badge/Discord-kimchios-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/kimchios)
+
+More about me and my projects [here](https://mrkiko.eu/)
