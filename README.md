@@ -1,13 +1,22 @@
-Hi! mrkiko here
+### MrKiko
 
-**What i work on:**
-[![MacBook](https://img.shields.io/badge/MacBook_Pro-M3_Pro_12C%2F18G-18181B?style=flat&logo=apple&logoColor=white)](https://github.com/kimchios)
+I build things, mostly in Go and Rust.
 
-**Where do i enjoy spending my time:**
-[![VR](https://img.shields.io/badge/Quest_3S-VR-0467DF?style=flat&logo=meta&logoColor=white)](https://github.com/kimchios)
+**Building**
+- [Keroku](https://keroku.dev): a Discord bot that stops scams, raids and hacked admins
+- [OstrakonDB](https://github.com/mrkiko1/OstrakonDB): a public database of confirmed Discord scams
+- [Hetaku](https://hetaku.dev): a privacy-friendly CDN without surprise bills
 
-**Mostly talking here:**
-[![Telegram](https://img.shields.io/badge/Telegram-chat-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/kimchios)
-[![Discord](https://img.shields.io/badge/Discord-kimchios-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/mr_kiko)
+**For fun**
+- [rayce](https://github.com/mrkiko1/rayce): cars that teach themselves to drive
+- [Peerku](https://github.com/mrkiko1/peerku): encrypted chat that lives in your terminal
 
-More about me and my projects [here](https://mrkiko.eu/)
+![Go](https://img.shields.io/badge/Go-1e1e21?style=flat&logo=go)
+![Rust](https://img.shields.io/badge/Rust-1e1e21?style=flat&logo=rust)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e1e21?style=flat&logo=typescript)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1e21?style=flat&logo=postgresql)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-1e1e21?style=flat&logo=cloudflare)
+
+[![Discord](https://lanyard.cnrad.dev/api/465618379642896394?bg=1e1e21&borderRadius=16px)](https://discord.com/users/465618379642896394)
+
+[mrkiko.eu](https://mrkiko.eu) · [Telegram](https://t.me/mrkiko1)
