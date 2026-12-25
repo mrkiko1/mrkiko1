@@ -1,3 +1,5 @@
+<img align="right" width="110" alt="Dancing cow" src="https://media.tenor.com/EusVCVAOv90AAAAM/dancing-cow-ai-tiktok-meme.gif">
+
 ### MrKiko
 
 I build things, mostly in Go and Rust.
