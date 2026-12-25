@@ -1,5 +1,10 @@
 <img align="right" width="110" alt="Dancing cow" src="https://media.tenor.com/EusVCVAOv90AAAAM/dancing-cow-ai-tiktok-meme.gif">
-
+<p align="center">
+<img height="90" alt="Spinning cat" src="https://media.tenor.com/blwK0rdIId8AAAAM/cat-oiiaoiia-cat.gif">
+<img height="90" alt="Banana cat" src="https://media.tenor.com/JfrX5uK-_qIAAAAM/banana-cat.gif">
+<img height="90" alt="Spinning capybara" src="https://media.tenor.com/9DaUGxM4hOYAAAAM/capybara-spin.gif">
+<img height="90" alt="Maxwell" src="https://media.tenor.com/6aKeL7KsWi0AAAAM/maxwell-maxwell-the-cat.gif">
+</p>
 ### MrKiko
 
 I build things, mostly in Go and Rust.
