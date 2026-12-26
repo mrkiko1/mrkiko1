@@ -1,10 +1,5 @@
-<img align="right" width="110" alt="Dancing cow" src="https://media.tenor.com/EusVCVAOv90AAAAM/dancing-cow-ai-tiktok-meme.gif">
-<p align="center">
-<img height="90" alt="Spinning cat" src="https://media.tenor.com/blwK0rdIId8AAAAM/cat-oiiaoiia-cat.gif">
-<img height="90" alt="Banana cat" src="https://media.tenor.com/JfrX5uK-_qIAAAAM/banana-cat.gif">
-<img height="90" alt="Spinning capybara" src="https://media.tenor.com/9DaUGxM4hOYAAAAM/capybara-spin.gif">
-<img height="90" alt="Maxwell" src="https://media.tenor.com/6aKeL7KsWi0AAAAM/maxwell-maxwell-the-cat.gif">
-</p>
+<img align="right" width="130" alt="Dancing cow" src="https://media.tenor.com/EusVCVAOv90AAAAM/dancing-cow-ai-tiktok-meme.gif">
+
 ### MrKiko
 
 I build things, mostly in Go and Rust.
@@ -23,14 +18,11 @@ I build things, mostly in Go and Rust.
 ![TypeScript](https://img.shields.io/badge/TypeScript-1e1e21?style=flat&logo=typescript)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1e21?style=flat&logo=postgresql)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-1e1e21?style=flat&logo=cloudflare)
-
+<br>
 ![tests](https://img.shields.io/badge/tests-probably_fine-1e1e21?style=flat)
 ![bugs](https://img.shields.io/badge/bugs-features-1e1e21?style=flat)
 ![sleep](https://img.shields.io/badge/sleep-404-1e1e21?style=flat)
-![works on](https://img.shields.io/badge/works_on-my_Xeon-1e1e21?style=flat)
 
+[![Discord](https://lanyard.cnrad.dev/api/465618379642896394?bg=1e1e21&borderRadius=16px&hideActivity=whenNotUsed)](https://discord.com/users/465618379642896394)
 
-![moo](https://readme-typing-svg.demolab.com?lines=moo;moooo;still+allegedly+a+developer&color=ABABB3)
-[![Discord](https://lanyard.cnrad.dev/api/465618379642896394?bg=1e1e21&borderRadius=16px)](https://discord.com/users/465618379642896394)
-
-[mrkiko.eu](https://mrkiko.eu) · [Telegram](https://t.me/mrkiko1)
+[mrkiko.eu](https://mrkiko.eu) | [Telegram](https://t.me/mrkiko1)
